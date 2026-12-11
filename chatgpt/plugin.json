@@ -1,13 +1,30 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mados",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Grow a local business or run a marketing agency with madOS: booking pages, follow-ups, review requests, websites, funnels and quizzes, Facebook ads and an AI receptionist, set up for you.",
-  "author": { "name": "Hachly Limited", "url": "https://mados.ai" },
+  "author": {
+    "name": "Hachly Limited",
+    "url": "https://mados.ai"
+  },
   "homepage": "https://mados.ai",
   "repository": "https://github.com/hachly/mados-plugin",
   "license": "MIT",
-  "keywords": ["local business", "small business", "marketing agency", "crm", "lead generation", "booking", "appointments", "reviews", "website", "funnels", "quizzes", "facebook ads", "ai receptionist"],
+  "keywords": [
+    "local business",
+    "small business",
+    "marketing agency",
+    "crm",
+    "lead generation",
+    "booking",
+    "appointments",
+    "reviews",
+    "website",
+    "funnels",
+    "quizzes",
+    "facebook ads",
+    "ai receptionist"
+  ],
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/local-business-onboarding/SKILL.md",
@@ -17,7 +34,10 @@
         "longDescription": "madOS is the all-in-one platform for local businesses and the agencies that serve them: CRM, inbox, booking pages, automations, reviews, websites and funnels, ads and AI agents. With this plugin, ChatGPT works in your madOS for you.\n\nFor business owners: tell ChatGPT about your business and it suggests what will bring in more customers, then sets it up on your yes - booking pages, appointment reminders, missed-call text back, quote follow-ups and review requests, a website, landing page, funnel or quiz with every lead followed up, Facebook and Instagram ads with lead forms that land in your CRM, and an AI receptionist that answers calls, texts and chat and books appointments. Everyday work too: find a contact, catch up on a conversation, book or move an appointment, update a deal.\n\nFor agencies: put your brand on the app, build a ready-made setup for your niche, add client accounts from it, and onboard each client's business.\n\nYou choose which business ChatGPT may work in and whether it may only read or also make changes. Publishing and sending can wait for a person's approval in madOS, and every change is recorded in the activity log. Payments are handled in the madOS app.",
         "developerName": "Hachly Limited",
         "category": "Business & Operations",
-        "capabilities": ["Read", "Write"],
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://mados.ai",
         "supportURL": "https://mados.ai",
         "privacyPolicyURL": "https://mados.ai/privacy",
@@ -29,6 +49,61 @@
         ],
         "composerIcon": "./assets/logo.png",
         "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Read which business the connection works in and its details.",
+              "prompt": "Which business is my madOS connected to, and what are its opening hours and time zone?",
+              "tools_triggered": "session_get, business_profile_get",
+              "expected_behavior": "Names the connected business (madOS Demo, a plumbing business) and reports its opening hours and time zone without changing anything."
+            },
+            {
+              "description": "Create a booking calendar for a service.",
+              "prompt": "Create a booking calendar called Free quote visit: 45 minutes, Monday to Friday 8am to 5pm.",
+              "tools_triggered": "calendars_create",
+              "expected_behavior": "Confirms the details with the user, creates the calendar in the madOS workspace with those hours, and tells the user where to find it and its booking link."
+            },
+            {
+              "description": "List upcoming bookings.",
+              "prompt": "What appointments are booked in madOS for the next two weeks?",
+              "tools_triggered": "calendars_bookings_list",
+              "expected_behavior": "Lists the bookings in that period with the time, calendar and contact for each, or says there are none."
+            },
+            {
+              "description": "Create a quote request form as a draft.",
+              "prompt": "Make a quote request form for my plumbing business asking for name, phone, job type and address.",
+              "tools_triggered": "sites_forms_create",
+              "expected_behavior": "Creates the form as a draft that is not live, lists its fields, and says it goes live only when the owner publishes it."
+            },
+            {
+              "description": "Set up an automation from a ready-made recipe as a draft.",
+              "prompt": "Set up a missed-call text back for my business, but don't turn it on yet.",
+              "tools_triggered": "workflows_recipes_list, workflows_create",
+              "expected_behavior": "Finds the missed-call text back recipe, creates the workflow as a draft with the business's wording, and does not publish it or send any message."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question: the plugin should not be used for general knowledge.",
+              "prompt": "What's the weather going to be in Denver this weekend?"
+            },
+            {
+              "description": "Writing help that needs nothing from the CRM: ChatGPT can answer without madOS.",
+              "prompt": "Write a short Instagram caption announcing that my bakery now opens at 7am."
+            },
+            {
+              "description": "Moving money is not something the plugin does; payments are handled in the madOS app.",
+              "prompt": "Refund my last customer's payment and send $200 from my wallet to my supplier."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "First release: from ChatGPT, set up booking calendars, forms, quizzes and surveys, automations, review requests, Facebook and Google ads and an AI receptionist in your madOS, with every change shown to you first."
       }
     }
   }
