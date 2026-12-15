@@ -3,13 +3,13 @@
   "mcpServers": {
     "madops": {
       "type": "streamable-http",
-      "url": "https://mcp.mados.ai/?tools=chatgpt",
+      "url": "https://mcp.madops.ai/?tools=chatgpt",
       "extensions": {
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "authorizationUrl": "https://mcp.mados.ai/oauth/v2/authorize",
-            "tokenUrl": "https://mcp.mados.ai/oauth/v2/token",
+            "authorizationUrl": "https://mcp.madops.ai/oauth/v2/authorize",
+            "tokenUrl": "https://mcp.madops.ai/oauth/v2/token",
             "client": { "mode": "cimd" }
           }
         }

@@ -25,7 +25,7 @@ In Claude Code:
 
 Then ask: "Help me grow my business with madOps" or "Set up my agency on madOps".
 
-The plugin connects to madOps at `https://mcp.mados.ai`. The first time, you enter your workspace address, sign in, and choose which business Claude may work in, what it may do and how much it may spend. If you run madOps yourself, use your own address followed by `/mcp`.
+The plugin connects to madOps at `https://mcp.madops.ai`. The first time, you enter your workspace address, sign in, and choose which business Claude may work in, what it may do and how much it may spend. If you run madOps yourself, use your own address followed by `/mcp`.
 
 ## Calls and recordings
 

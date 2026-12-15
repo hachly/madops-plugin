@@ -2,7 +2,7 @@
   "mcpServers": {
     "madops": {
       "type": "http",
-      "url": "https://mcp.mados.ai"
+      "url": "https://mcp.madops.ai"
     }
   }
 }
