@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "madops",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Grow a local business or run a marketing agency with madOps: booking pages, follow-ups, review requests, websites, funnels and quizzes, Facebook ads and an AI receptionist, set up for you.",
   "author": {
     "name": "Hachly Limited",
