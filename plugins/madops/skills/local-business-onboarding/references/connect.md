@@ -14,7 +14,7 @@ Before anything else, read the session, naming the actions you expect to use. Wi
 
 ```js
 async () => {
-  const s = await madOS.session.get({ tools: ["pipelines.create", "calendars.create", "workflows.create", "sites.files.write"] });
+  const s = await madOps.session.get({ tools: ["pipelines.create", "calendars.create", "workflows.create", "sites.files.write"] });
   return { me: s.user, business: s.subAccounts, access: s.grant?.access, may: s.may };
 }
 ```
@@ -26,7 +26,7 @@ Without `execute`, call `session_get` with the same `tools` input. `business` li
 madOps answers either with two tools, `search` and `execute`:
 
 
-- `search` runs your function over the catalogue of actions this connection may call. Each entry has its name, how a script calls it (`madOS.calendars.create`), what it does, whether it reads or writes, whether a person may have to approve it, and its TypeScript declaration (`types`).
-- `execute` runs an async function against the `madOS` client and answers only what it returns.
+- `search` runs your function over the catalogue of actions this connection may call. Each entry has its name, how a script calls it (`madOps.calendars.create`), what it does, whether it reads or writes, whether a person may have to approve it, and its TypeScript declaration (`types`).
+- `execute` runs an async function against the `madOps` client and answers only what it returns.
 
 or with each action as a tool of its own (`contacts_create`, `sites_files_write`). The flow is the same; only the calls look different. An action not offered as a tool on this connection is done by the owner in the app.

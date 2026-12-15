@@ -30,7 +30,7 @@ A few things worth knowing:
 ```js
 async () => {
   const day = (d) => ({ day: d, windows: [{ opens: "07:00", closes: "18:00" }] });
-  const { id, name, link } = await madOS.calendars.create({
+  const { id, name, link } = await madOps.calendars.create({
     name: "Free quote visit",
     timeZone: "America/Denver",
     durationMinutes: 45,
@@ -53,7 +53,7 @@ async () => {
 A change that needs a person (publishing a workflow is one) stops the script there; the code cannot catch it. The answer says which call stopped and that nothing after it ran, and gives an `approval` (its id and a link where a person decides) and a `resume` object.
 
 1. Tell the owner what it asks, in plain words, and give them the link. They approve or reject it there, signed in to madOps.
-2. Wait until they say they decided. You may read the request with `madOS.approvals.get({ id })`.
+2. Wait until they say they decided. You may read the request with `madOps.approvals.get({ id })`.
 3. Run the same code again with the `resume` fields exactly as given (`operation_id` and `approvals`), within 24 hours. What ran before is not made again; the approved change goes through and the script goes on. A script with several such changes stops at each in turn.
 4. If they rejected it, leave it out and say so.
 

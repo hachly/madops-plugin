@@ -21,7 +21,7 @@ The madOps connector signs the agency owner in on first use. For agency work the
 
 ```js
 async () => {
-  const s = await madOS.session.get({ tools: ["brands.create", "clients.create", "client-plans.create", "snapshots.create"] });
+  const s = await madOps.session.get({ tools: ["brands.create", "clients.create", "client-plans.create", "snapshots.create"] });
   return { me: s.user, account: s.account, wholeAccount: s.grant?.wholeAccount, access: s.grant?.access, may: s.may, clients: s.subAccounts?.length };
 }
 ```

@@ -19,7 +19,7 @@ Tell Claude about your business. It asks the right questions, suggests what will
 In Claude Code:
 
 ```
-/plugin marketplace add hachly/mados-plugin
+/plugin marketplace add hachly/madops-plugin
 /plugin install madops@madops
 ```
 

@@ -25,7 +25,7 @@ A Site is a small code project. Read the description of `sites_files_write` for 
        { path: "components/Hero.jsx", content: "export default function Hero() { ... }" },
        { path: "pages/<page id>.json", content: "{ \"format\": 1, ... }" },
      ];
-     const saved = await madOS.sites.files.write({ projectId: "<id>", files, expectedVersion: 1 });
+     const saved = await madOps.sites.files.write({ projectId: "<id>", files, expectedVersion: 1 });
      return { version: saved.version, warnings: saved.warnings };
    }
    ```
