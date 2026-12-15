@@ -1,6 +1,6 @@
 # Growth playbook
 
-Pick from these by what the owner told you and the goals they gave. Three to six things, the ones that serve their goals soonest, beat a long list. Each line is something madOS can do; find the actions with `search`.
+Pick from these by what the owner told you and the goals they gave. Three to six things, the ones that serve their goals soonest, beat a long list. Each line is something madOps can do; find the actions with `search`.
 
 ## Every business
 

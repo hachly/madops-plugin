@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "mados": {
+    "madops": {
       "type": "http",
       "url": "https://mcp.mados.ai"
     }

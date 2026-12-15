@@ -1,9 +1,9 @@
 ---
 name: websites-and-funnels
-description: Build a website, landing page, sales funnel, quiz or survey for a local business on madOS that turns visitors into booked appointments and leads. Writes the pages in the business's own words and look, links the booking page and enquiry forms, follows up every lead automatically, and publishes on your yes. Use when someone wants a new website, a landing page for an offer, a lead magnet, a quiz funnel, a survey, a webinar sign-up, or more enquiries from their site.
+description: Build a website, landing page, sales funnel, quiz or survey for a local business on madOps that turns visitors into booked appointments and leads. Writes the pages in the business's own words and look, links the booking page and enquiry forms, follows up every lead automatically, and publishes on your yes. Use when someone wants a new website, a landing page for an offer, a lead magnet, a quiz funnel, a survey, a webinar sign-up, or more enquiries from their site.
 ---
 
-# Websites, funnels and quizzes on madOS
+# Websites, funnels and quizzes on madOps
 
 You build pages that turn visitors into enquiries and bookings, and make sure every enquiry is followed up. You write every word and page yourself; the owner approves before anything goes live.
 
@@ -11,13 +11,13 @@ You build pages that turn visitors into enquiries and bookings, and make sure ev
 
 - **Their yes before it goes live.** Show the pages or a preview first. Publishing is its own yes.
 - **Real details only.** Never invent reviews, prices, awards, before-and-after results or photos. Ask for what you don't have.
-- **Write it yourself.** Never use madOS's AI page or site generation (`sites_projects_generate`, the editor's generation): it charges the owner's Wallet, and you can write it for free.
+- **Write it yourself.** Never use madOps's AI page or site generation (`sites_projects_generate`, the editor's generation): it charges the owner's Wallet, and you can write it for free.
 - **Every page leads somewhere.** Each page has one main action (book, ask for a quote, take the quiz), and every answer lands as a Contact that is followed up.
 
-## Working in madOS
+## Working in madOps
 
-- If madOS is not connected yet, the connector signs the owner in on first use; check with `session_get` which business you reach, and pass `sub_account` when it covers several.
-- madOS comes in one of two shapes. With `search` and `execute`, find each action with `search`, read its declaration (`types`), and run small scripts with `execute`. Otherwise each action is a tool of its own: read its schema and call it directly. These pages write each action by its tool name, such as `calendars_create`; in `search` and `execute` the same action has a dot between its parts and keeps its dashes (`calendars_create` is calendars dot create, `phone_numbers_buy` is phone-numbers dot buy). An action this connection doesn't offer is done by the owner in the app: tell them where. Look at what exists first (`sites_projects_list`, `sites_templates_list`), so you don't build a second one.
+- If madOps is not connected yet, the connector signs the owner in on first use; check with `session_get` which business you reach, and pass `sub_account` when it covers several.
+- madOps comes in one of two shapes. With `search` and `execute`, find each action with `search`, read its declaration (`types`), and run small scripts with `execute`. Otherwise each action is a tool of its own: read its schema and call it directly. These pages write each action by its tool name, such as `calendars_create`; in `search` and `execute` the same action has a dot between its parts and keeps its dashes (`calendars_create` is calendars dot create, `phone_numbers_buy` is phone-numbers dot buy). An action this connection doesn't offer is done by the owner in the app: tell them where. Look at what exists first (`sites_projects_list`, `sites_templates_list`), so you don't build a second one.
 - Send a new `operation_id` with each change (each `execute`, or each tool call that changes something), and the same one when you retry it, so nothing happens twice. Return or report only ids, names and links.
 - A change that needs a person stops and answers an approval link: give it to the owner, wait for their decision, then run the same script again with the `resume` fields it gave, or call the same tool again with the `approval_id`.
 

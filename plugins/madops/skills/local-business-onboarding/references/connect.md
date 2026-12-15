@@ -1,12 +1,12 @@
-# Connecting madOS
+# Connecting madOps
 
-This plugin brings the madOS connector with it. The first time a madOS tool is used, the owner signs in:
+This plugin brings the madOps connector with it. The first time a madOps tool is used, the owner signs in:
 
 1. They enter their workspace address: the address of the app they sign in to (an agency's own address works too).
-2. They sign in there with their own madOS sign-in.
+2. They sign in there with their own madOps sign-in.
 3. They choose **which business** (Sub-account) you may work in, **what you may do** (read and draft only, or full access; building needs full access) and **a spending cap**, which you can suggest keeping small, since setup itself costs nothing.
 
-If the connector is not signed in yet, the owner connects madOS where their assistant keeps its apps or connectors.
+If the connector is not signed in yet, the owner connects madOps where their assistant keeps its apps or connectors.
 
 ## Check it
 
@@ -23,7 +23,7 @@ Without `execute`, call `session_get` with the same `tools` input. `business` li
 
 ## The two shapes
 
-madOS answers either with two tools, `search` and `execute`:
+madOps answers either with two tools, `search` and `execute`:
 
 
 - `search` runs your function over the catalogue of actions this connection may call. Each entry has its name, how a script calls it (`madOS.calendars.create`), what it does, whether it reads or writes, whether a person may have to approve it, and its TypeScript declaration (`types`).

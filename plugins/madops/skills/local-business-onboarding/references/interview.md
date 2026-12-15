@@ -8,7 +8,7 @@ Before your first question, collect what you already know:
 
 - your memory of this person and your past chats with them, and any files they have shared;
 - their current website, if you know it and can read it;
-- madOS itself, read only: `session_get`, the business's settings, and what exists already (pipelines, calendars, workflows, forms and sites, and how many Contacts there are).
+- madOps itself, read only: `session_get`, the business's settings, and what exists already (pipelines, calendars, workflows, forms and sites, and how many Contacts there are).
 
 Then show it back in a few lines ("Here is what I know about Juniper Plumbing: ...") and ask the owner to correct or add to it.
 
@@ -25,6 +25,6 @@ What you need to know:
 - **Goals for the next three months,** in numbers where they have them: more appointments a week, fewer no-shows, more reviews, bigger jobs, people coming back sooner.
 - **What stays:** the phone number, calendar, domain and website they already have and want to keep.
 - **Look and voice:** logo, colours, photos, and how they talk to their clients.
-- **Limits:** time, a budget for text messages and email, and who will look after madOS day to day.
+- **Limits:** time, a budget for text messages and email, and who will look after madOps day to day.
 
-Never ask for passwords or card details, and don't ask what madOS can already tell you.
+Never ask for passwords or card details, and don't ask what madOps can already tell you.

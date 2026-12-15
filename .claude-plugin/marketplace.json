@@ -1,16 +1,16 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "mados",
-  "description": "madOS for local businesses and marketing agencies.",
-  "owner": { "name": "Hachly", "url": "https://mados.ai" },
+  "name": "madops",
+  "description": "madOps for local businesses and marketing agencies.",
+  "owner": { "name": "Hachly", "url": "https://madops.ai" },
   "plugins": [
     {
-      "name": "mados",
-      "displayName": "madOS",
-      "description": "Grow a local business or run a marketing agency with Claude. It interviews you, suggests what will bring in more customers, then builds it in madOS: booking pages, follow-ups, review requests, websites, funnels and quizzes, Facebook and Google ads, and an AI receptionist. Agencies set up their own brand, client plans and client accounts.",
+      "name": "madops",
+      "displayName": "madOps",
+      "description": "Grow a local business or run a marketing agency with Claude. It interviews you, suggests what will bring in more customers, then builds it in madOps: booking pages, follow-ups, review requests, websites, funnels and quizzes, Facebook and Google ads, and an AI receptionist. Agencies set up their own brand, client plans and client accounts.",
       "category": "marketing",
-      "source": "./plugins/mados",
-      "homepage": "https://mados.ai"
+      "source": "./plugins/madops",
+      "homepage": "https://madops.ai"
     }
   ]
 }

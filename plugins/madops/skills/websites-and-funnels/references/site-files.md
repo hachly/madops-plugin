@@ -1,8 +1,8 @@
 # Writing a site's files
 
-This is how a website, landing page or funnel is written. You write it yourself, as files on the owner's computer or wherever you keep files, and upload them. madOS's AI page drafting is never used for this: it charges the owner's Wallet, and you can do it for free.
+This is how a website, landing page or funnel is written. You write it yourself, as files on the owner's computer or wherever you keep files, and upload them. madOps's AI page drafting is never used for this: it charges the owner's Wallet, and you can do it for free.
 
-## What a madOS site is
+## What a madOps site is
 
 A Site is a small code project. Read the description of `sites_files_write` for the exact rules; in short:
 
