@@ -1,4 +1,4 @@
-# madOps for Claude
+# madOps™ for Claude
 
 Grow a local business or run a marketing agency with Claude and [madOps](https://madops.ai).
 
