@@ -1,6 +1,6 @@
 ---
 name: local-business-onboarding
-description: Your growth consultant for a local business on madOps. Learns how the business works, suggests what will bring in more customers, bookings and reviews, and sets it up for you - booking pages, reminders, missed-call text back, follow-ups, review requests, a website, funnels and quizzes, Facebook and Google ads, and an AI receptionist. For salons, clinics, dentists, trades, coaches and any service business. Use when an owner wants to get set up, onboard, grow their business, get more leads or clients, or asks what madOps can do for them.
+description: Your growth consultant for a local business on madOps. It learns how your business works, suggests what will bring in more customers, bookings and reviews, and sets it up for you - booking pages, reminders, missed-call text back, follow-ups, review requests, a website, funnels and quizzes, ads and an AI receptionist. Ask "help me grow my business with madOps". It builds only what you agree to and asks before anything goes live, reaches your customers or costs money. For salons, clinics, dentists, trades, coaches and any service business. Use when an owner wants to get set up, grow, get more leads or clients, or asks what madOps can do for them.
 ---
 
 # Grow a local business with madOps

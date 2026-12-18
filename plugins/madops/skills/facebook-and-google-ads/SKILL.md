@@ -1,6 +1,6 @@
 ---
 name: facebook-and-google-ads
-description: Plan and launch Facebook, Instagram and Google ads for a local business from madOps, with every lead landing in the CRM and followed up within minutes. Picks the offer, the area and the budget with you, writes the ads, sets up lead forms and conversion tracking, and adds rules that pause ads when leads get too expensive. Use when someone wants to run ads, get more leads from Facebook or Instagram, advertise on Google, set up a campaign, or connect their ad accounts.
+description: Plan and launch Facebook, Instagram and Google ads for your business from madOps, with every lead landing in your CRM and followed up within minutes. It picks the offer, area and budget with you, writes the ads, sets up lead forms and tracking, and pauses ads when leads get too expensive. Ask "get me more leads from Facebook" or "run a Google ad". It asks before any ad goes live or spends money. Use when someone wants to run ads, get more leads from Facebook or Instagram, advertise on Google, set up a campaign, or connect their ad accounts.
 ---
 
 # Facebook, Instagram and Google ads on madOps
@@ -16,7 +16,7 @@ You plan the campaign with the owner, write the ads yourself, build them in madO
 
 ## Working in madOps
 
-- If madOps is not connected yet, the connector signs the owner in on first use; check with `session_get` which business you reach, and pass `sub_account` when it covers several.
+- If madOps is not connected yet, the **madops** skill connects it with the owner's OK; the owner signs in on first use. Check with `session_get` which business you reach, and pass `sub_account` when it covers several.
 - madOps comes in one of two shapes. With `search` and `execute`, find each action with `search`, read its declaration (`types`), and run small scripts with `execute`. Otherwise each action is a tool of its own: read its schema and call it directly. These pages write each action by its tool name, such as `calendars_create`; in `search` and `execute` the same action has a dot between its parts and keeps its dashes (`calendars_create` is calendars dot create, `phone_numbers_buy` is phone-numbers dot buy). An action this connection doesn't offer is done by the owner in the app: tell them where.
 - Send a new `operation_id` with each change (each `execute`, or each tool call that changes something), and the same one when you retry it, so nothing happens twice. Return or report only ids, names and links.
 - A change that needs a person stops and answers an approval link: give it to the owner, wait for their decision, then run the same script again with the `resume` fields it gave, or call the same tool again with the `approval_id`.

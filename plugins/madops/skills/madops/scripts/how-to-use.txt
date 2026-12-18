@@ -1,0 +1,7 @@
+Reading madOps's public source (for agents that can run commands)
+
+Run: node <this skill's folder>/scripts/source.mjs [--refresh]
+
+It keeps a read-only copy of the public madOps repository in ~/.cache/madops/source (a shallow git clone; on Windows %LOCALAPPDATA%\madops\cache), refreshes it once a day, and prints the commit and a map of where things are: the server's code, where each tool is declared, Roles and rights, every tool's input and output types, the feature lists with their acceptance cases, and the words the app shows. MADOPS_SOURCE_REPO points it at a fork or a self-hosted install's own repository; MADOPS_SOURCE_DIR moves the copy.
+
+Search the copy (rg or grep): start with the feature lists for how something works, then find the tool by its name in quotes in the server code the map names, then read its handler. Cite file paths relative to the copy, with the commit. Never edit the copy. If the script fails, say why and do not answer from memory.

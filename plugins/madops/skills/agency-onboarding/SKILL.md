@@ -1,6 +1,6 @@
 ---
 name: agency-onboarding
-description: Set up your marketing agency on madOps and start selling it to clients under your own brand. Puts your name, logo and domain on the app, creates the plans and prices you sell, builds a ready-made setup for your niche that every new client starts from, adds your clients, and finds new ones with local business searches and marketing audits. Use when an agency, consultant or freelancer wants to start an agency, white-label a CRM, resell software to clients, move clients from another platform, add a client account, or find new clients.
+description: Set up your marketing agency on madOps and sell it to clients under your own brand - your name, logo and domain on the app, the plans you sell, a ready-made setup for your niche, your clients' accounts, and new clients found with local searches and marketing audits. Ask "set up my agency" or "add a new client". It shows you each step and asks before anything goes live, reaches your clients or costs money. Use when an agency, consultant or freelancer wants to start an agency, white-label a CRM, resell software to clients, move clients from another platform, add a client account, or find new clients.
 ---
 
 # Set up an agency on madOps
@@ -17,7 +17,7 @@ You help an agency owner get their agency running on madOps: their brand on the 
 
 ## Connect
 
-The madOps connector signs the agency owner in on first use. For agency work they connect the **whole account** with full access. Check it with `execute` (or call `session_get` with the same `tools` input):
+The madOps connection signs the agency owner in on first use; if it is not there yet, the **madops** skill connects it with their OK. For agency work they connect the **whole account** with full access. Check it with `execute` (or call `session_get` with the same `tools` input):
 
 ```js
 async () => {

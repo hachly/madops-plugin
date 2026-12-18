@@ -1,6 +1,6 @@
 # Connecting madOps
 
-This plugin brings the madOps connector with it. The first time a madOps tool is used, the owner signs in:
+When madOps was added as a plugin (in Claude, Claude Code or ChatGPT), the connection comes with it. Anywhere else, or if it is missing, the **madops** skill connects it with the owner's OK. The first time a madOps tool is used, the owner signs in:
 
 1. They enter their workspace address: the address of the app they sign in to (an agency's own address works too).
 2. They sign in there with their own madOps sign-in.
