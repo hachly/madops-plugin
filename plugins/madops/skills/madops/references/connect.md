@@ -1,6 +1,6 @@
 # Connecting an AI to madOps
 
-The madOps address is `https://mcp.madops.ai`. If the person runs madOps themselves, or their agency gave them its own app address, use that address followed by `/mcp` instead (for example `https://app.youragency.com/mcp`).
+The madOps address is `https://mcp.madops.ai`. If the person runs madOps themselves, or their agency gave them its own app address, use that address followed by `/mcp` instead (for example `https://app.youragency.example/mcp`).
 
 Signing in always happens in their browser, on madOps's own page: they sign in, choose which business (Sub-account) the AI may work in, whether it may change things or only read and draft, and how much it may spend. They can end the connection at any time. Never ask for a password, a key or a code in the chat.
 
